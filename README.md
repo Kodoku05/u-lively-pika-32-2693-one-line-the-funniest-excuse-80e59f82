@@ -9,7 +9,8 @@ time. `main.py` scores five drafted excuses against the judge's brief
 — a clear sickness, a high-status victim, a concrete object, and a
 deadpan closing twist — and writes the winner, at most 160 characters
 on a single line, to `/output/entry.txt`. The drafts and the reasoning
-behind the pick are in `CANDIDATES.md`. Standard library only.
+behind the pick are in `CANDIDATES.md`. The winning line is 132
+characters. Standard library only.
 
 ## Run it
 

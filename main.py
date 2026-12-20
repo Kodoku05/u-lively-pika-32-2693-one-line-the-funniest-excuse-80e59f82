@@ -27,7 +27,8 @@ CANDIDATES = [
     "toilet, and HR says barefoot-and-haunted violates the dress code.",
 ]
 
-# Signals the brief rewards, weighted by how hard they land.
+# Signals the brief rewards, weighted by how hard they land in a
+# head-to-head read: the twist counts most, the victim next.
 SICK_WORDS = ("sick", "fever", "cough", "sneezed", "can't come in")
 STATUS_WORDS = ("boss", "CEO", "HR")
 OBJECT_WORDS = ("cake", "keyboard", "badge", "shoes", "chat")
